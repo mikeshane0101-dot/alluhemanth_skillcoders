@@ -1,0 +1,53 @@
+# Skill Coders - Robot Configuration
+# This file controls how search engines crawl and index the website
+
+# Allow all search engines by default
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /profile/
+Disallow: /cart/
+Disallow: /.env
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /*.json$
+Disallow: /api/
+Disallow: /internal/
+
+# Crawl delay for general bots (in seconds)
+Crawl-delay: 1
+
+# Specific rules for Googlebot (no crawl delay)
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /.env
+Disallow: /node_modules/
+Crawl-delay: 0
+
+# Specific rules for Bingbot
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Crawl-delay: 1
+
+# Priority bots - full access
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.skillcoders.com/sitemap.xml
+Sitemap: https://www.skillcoders.com/sitemap-courses.xml

@@ -1,0 +1,79 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ============================================================================
+# ENVIRONMENT VARIABLES - NEVER COMMIT (SECURITY CRITICAL)
+# ============================================================================
+# These files contain sensitive credentials and API keys
+.env
+.env.local
+.env.*.local
+.env.production
+.env.production.local
+.env.development.local
+
+# ============================================================================
+# SENSITIVE FILES
+# ============================================================================
+# Firebase credentials
+firebase-key.json
+serviceAccountKey.json
+
+# AWS credentials
+.aws/
+aws-credentials.json
+
+# API keys and secrets
+*-credentials.json
+*-secret.json
+secrets/
+
+# ============================================================================
+# IDE SPECIFIC
+# ============================================================================
+.vscode/settings.json
+.vscode/launch.json
+.DS_Store
+*.swp
+*.swo
+
+# ============================================================================
+# BUILD AND DEPLOYMENT
+# ============================================================================
+# Package manager lock files (optional - choose one)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb
+
+# Deployment directories
+.vercel
+.netlify
+dist/
+
+# Temporary files
+*.tmp
+*.temp
+
