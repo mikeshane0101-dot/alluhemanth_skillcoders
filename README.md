@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# Welcome to your skill coders project
+# scnew-2026apr
+
 # Welcome to your skill coders project
 
 ## Project info
