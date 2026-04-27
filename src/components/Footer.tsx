@@ -120,7 +120,7 @@
          {/* Bottom Bar */}
          <div className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
            <p className="text-sm text-muted-foreground">
-             © 2026 SkillCoders. All rights reserved. Designed by © Buildursite.ui
+             © 2026 SkillCoders. All rights reserved. Designed by © Skill Coders
            </p>
            <div className="flex items-center gap-4">
              {/* Social Icons */}

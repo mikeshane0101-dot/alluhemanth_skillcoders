@@ -354,3 +354,5 @@ For issues or questions, refer to:
 - `src/services/INTEGRATION_GUIDE.md` - Code examples
 - `src/services/api.ts` - API client implementation
 - `src/services/hooks.ts` - Available hooks
+---
+Website was designed by skill coders
